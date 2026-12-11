@@ -7,6 +7,7 @@
 下面 7 张动图是同一段 21 秒口播（讲「AI 怎么读懂一句话」）在 7 套风格里的同一个 5 秒（7.6–12.6 秒：提示词 → 分词器把句子剪成 Token）。
 
 > 出品：《大师的AI小灶》。完整展示视频（7 套同步平铺 + 每套完整一遍）发在 X：[@dashiAIxz](https://x.com/dashiAIxz)。
+> 在线试跑：无需先在本地配置环境，可直接[上传 15–60 秒中文口播在线生成风格动画](https://socialistic.ai/zh/skill/dashi-animationstyle-839da7?utm_source=github&utm_medium=readme&utm_campaign=20261204-vibe-knowledge-explainer&utm_content=hyperlink)（也支持参考图或文字描述定新风格）。
 
 ## 自带 7 套风格
 
